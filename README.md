@@ -1,8 +1,6 @@
 # adaptive-memory-engine
 Adaptive Memory Engine: Forget, Merge, Edit | An open-source AI memory layer that self-cleans, resolves identities, and puts humans in control.
 
-Alright, let’s make this real and repo-ready. If you’re aiming to drop this on GitHub and point to it at PyCon / LinkedIn, here’s a crisp setup.
-
 ## 📜 Requirements Spec
 
 ### 1. Purpose
